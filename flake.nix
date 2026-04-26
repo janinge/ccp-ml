@@ -2,11 +2,11 @@
   description = "Nix + uv development environment for Marimo-based EO/ML work";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
     flake-utils.url = "github:numtide/flake-utils";
   };
 
-  outputs = { nixpkgs, flake-utils, ... }:
+  outputs = { self, nixpkgs, flake-utils, ... }:
     flake-utils.lib.eachSystem [
       "x86_64-linux"
       "aarch64-linux"
@@ -19,7 +19,7 @@
           inherit system;
         };
         lib = pkgs.lib;
-        python = pkgs.python312;
+        python = pkgs.python313;
         nativeLibs = with pkgs; [
           expat
           gdal
@@ -104,6 +104,25 @@
           };
 
         formatter = pkgs.nixfmt;
+
+        apps.default = {
+          type = "app";
+          program = toString (pkgs.writeShellScript "ccp-explore" ''
+            cd ${self}
+            exec ${pkgs.uv}/bin/uv run --no-project \
+              --python ${python}/bin/python \
+              --with 'marimo[recommended]==0.23.3' \
+              --with 'altair>=5.5,<6' \
+              --with 'duckdb>=1.4.0,<2' \
+              --with 'pandas>=2.2,<3' \
+              --with 'numpy>=2.2,<3' \
+              --with 'pyarrow>=20,<100' \
+              --with 'vegafusion>=2.0,<3' \
+              --with 'vl-convert-python>=1.9,<2' \
+              --with 'wigglystuff==0.2.39' \
+              marimo run ${self}/notebooks
+          '');
+        };
       }
     );
 }

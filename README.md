@@ -73,11 +73,19 @@ The reason we mainly focus on `country-year` is that it is most aligned with str
 
 ## Environment Setup
 
-### Competition Data (Required for the data ingestion notebook, and some thumbnails)
+### Express Exploration
 
-Download `evaluation_dataset.zip` and `train_dataset.zip` from Solafune:
+You can use the Benchmark Log Explorer and EDA notebooks to investigate results stored in this repo, without cloning it or installing anything on your machine. Just open a terminal and type:
 
-https://solafune.com/competitions/1918ccd7-eb06-4cfc-822f-a9823c63b2c1?tab=&menu=data
+```bash
+nix run github:janinge/ccp-ml
+```
+
+Assuming that you have [Nix](https://nixos.org/download/) installed, this will fetch the repo and its dependencies automatically and open a notebook browser in your browser.
+
+### Competition Data
+
+Download `evaluation_dataset.zip` and `train_dataset.zip` from [Solafune](https://solafune.com/competitions/1918ccd7-eb06-4cfc-822f-a9823c63b2c1?tab=&menu=data).
 
 After downloading, either:
 
@@ -88,10 +96,9 @@ After downloading, either:
 
 #### Recommended Setup (using Nix w/included uv)
 
-1. Enter the dev shell with `nix develop` (or enable `direnv allow`).
-2. Sync the full environment: `uv sync --group eo --group widgets --group models --group embeddings`
-3. Launch the notebook launcher (main quickstart entrypoint):
-   - `uv run marimo run notebooks`
+1. Clone the repository using `git clone https://github.com/janinge/ccp-ml.git && cd ccp-ml`.
+2. Enter the dev shell with `nix develop` (or enable `direnv allow`).
+3. Launch the notebook launcher: `uv run marimo run notebooks`
 
 This lists all notebooks in `notebooks/` and lets you start them from the web interface.
 
@@ -99,8 +106,9 @@ This lists all notebooks in `notebooks/` and lets you start them from the web in
 
 You can still run this repo with `uv` or `pip` if you do not use Nix.
 
-1. Create/activate a Python 3.12 environment.
-2. Install either of these, then run:
+1. Clone the repository.
+2. Create/activate a Python 3.13 environment.
+3. Install either of these, then run:
    - `uv`: `uv sync` (plus groups below)
    - `pip`: `pip install -e .` (plus extras below)
 

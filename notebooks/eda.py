@@ -6,7 +6,7 @@
 
 import marimo
 
-__generated_with = "0.23.2"
+__generated_with = "0.23.3"
 app = marimo.App(width="medium")
 
 
@@ -27,9 +27,9 @@ def init():
     import duckdb
     from pathlib import Path
 
-    alt.data_transformers.enable("vegafusion")
+    _ = alt.data_transformers.enable("vegafusion")
 
-    _con = duckdb.connect("inferred/workspace.duckdb")
+    _con = duckdb.connect("inferred/workspace.duckdb", read_only=True)
     df = _con.sql(
         "SELECT b.*, s.* EXCLUDE (location_id, timestamp, split) "
         "FROM base_table b JOIN satellite_features s USING (location_id, timestamp)"
@@ -922,8 +922,12 @@ def satellite_thumbnail_helpers():
     from functools import lru_cache
 
     import numpy as _np
-    import rasterio as _rasterio
-    from rasterio.enums import Resampling as _Resampling
+    try:
+        import rasterio as _rasterio
+        from rasterio.enums import Resampling as _Resampling
+        _RASTERIO_AVAILABLE = True
+    except ImportError:
+        _RASTERIO_AVAILABLE = False
 
     s2_bands = ["B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8", "B8A", "B9", "B11", "B12"]
     s2_band_to_index = {band: idx for idx, band in enumerate(s2_bands, start=1)}
@@ -955,6 +959,8 @@ def satellite_thumbnail_helpers():
 
 
     def _read_with_retry(path_str, indexes, size):
+        if not _RASTERIO_AVAILABLE:
+            raise ImportError("rasterio not installed — install the 'eo' group to view thumbnails")
         with _rasterio.open(path_str) as ds:
             if isinstance(indexes, int):
                 shape = (size, size)

@@ -6,7 +6,7 @@
 
 import marimo
 
-__generated_with = "0.23.2"
+__generated_with = "0.23.3"
 app = marimo.App(width="full")
 
 
@@ -152,7 +152,8 @@ def init():
                     "status_counts",
                 ]
             )
-        logs = pd.concat(frames, ignore_index=True) if frames else pd.DataFrame()
+        non_empty = [f.dropna(axis=1, how="all") for f in frames if not f.empty]
+        logs = pd.concat(non_empty, ignore_index=True) if non_empty else pd.DataFrame()
         if not logs.empty and "timestamp" in logs.columns:
             logs["run_datetime"] = pd.to_datetime(logs["timestamp"], unit="s", utc=True)
         return inventory, logs, pd.DataFrame(errors)
@@ -193,9 +194,9 @@ def init():
             ordered["delta_vs_best_in_view"] = ordered["mean_rmsle"] - ordered["mean_rmsle"].min()
             ordered["within_view_rank"] = ordered["mean_rmsle"].rank(method="dense", ascending=True).astype(int)
         ordered["fit_seconds"] = ordered["fit_seconds"].astype(float)
-        ordered["log10_fit_seconds"] = np.log10(ordered["fit_seconds"].clip(lower=1e-3))
+        ordered["log10_fit_seconds"] = np.log10(ordered["fit_seconds"].fillna(1e-3).clip(lower=1e-3))
         ordered["run_datetime_text"] = ordered["timestamp"].map(_timestamp_text)
-        return ordered
+        return ordered.dropna(subset=["mean_rmsle"]).reset_index(drop=True)
 
     def summarize_scope(raw_frame: pd.DataFrame, best_frame: pd.DataFrame) -> dict[str, object]:
         if raw_frame.empty:
@@ -419,7 +420,7 @@ def init():
     )
 
 
-@app.cell
+@app.cell(hide_code=True)
 def _(LOG_DIR, load_benchmark_logs):
     inventory_df, all_logs_df, load_errors_df = load_benchmark_logs(LOG_DIR)
     return all_logs_df, inventory_df, load_errors_df
@@ -709,7 +710,8 @@ def _(alt, mo, selected_best_df, selected_validation_name):
             .index.tolist()
         )
 
-        base_heatmap = alt.Chart(selected_best_df).encode(
+        chart_data = selected_best_df.where(selected_best_df.notna(), other=None)
+        base_heatmap = alt.Chart(chart_data).encode(
             alt.X("feature_label:N", title=None, sort=chart_feature_order),
             alt.Y("model_name:N", title=None, sort=chart_model_order),
             tooltip=[
@@ -751,7 +753,7 @@ def _(alt, mo, selected_best_df, selected_validation_name):
         )
 
         instability_scatter = (
-            alt.Chart(selected_best_df)
+            alt.Chart(chart_data)
             .mark_circle(opacity=0.8)
             .encode(
                 alt.X("mean_rmsle:Q", title="Mean RMSLE"),
@@ -773,7 +775,7 @@ def _(alt, mo, selected_best_df, selected_validation_name):
         )
 
         fit_time_histogram = (
-            alt.Chart(selected_best_df)
+            alt.Chart(chart_data)
             .properties(width=180, height=260)
             .mark_bar(opacity=0.8)
             .encode(
@@ -819,8 +821,9 @@ def _(alt, mo, selected_best_df, selected_validation_name):
                 kind="info",
             )
         else:
+            tabpfn_chart_data = tabpfn_compare.where(tabpfn_compare.notna(), other=None)
             tabpfn_gap_chart = alt.layer(
-                alt.Chart(tabpfn_compare)
+                alt.Chart(tabpfn_chart_data)
                 .mark_bar()
                 .encode(
                     alt.X("gap:Q", title="TabPFN RMSLE gap vs best non-TabPFN"),
@@ -842,7 +845,7 @@ def _(alt, mo, selected_best_df, selected_validation_name):
                         alt.Tooltip("runtime_ratio:Q", format=".1f"),
                     ],
                 ),
-                alt.Chart(tabpfn_compare)
+                alt.Chart(tabpfn_chart_data)
                 .mark_circle(color="#0f172a", opacity=0.9)
                 .encode(
                     alt.X("gap:Q"),
@@ -935,13 +938,13 @@ def _(
                 float(audit_best_df["mean_rmsle"].min()),
                 float(audit_best_df["mean_rmsle"].max()),
             ]
-            audit_heatmap_base = alt.Chart(audit_best_df).properties(
+            audit_chart_data = audit_best_df.where(audit_best_df.notna(), other=None)
+            audit_heatmap_base = alt.Chart(audit_chart_data).properties(
                 width=220,
                 height=max(220, 24 * len(audit_model_order)),
             ).encode(
                 alt.X("feature_label:N", title=None, sort=audit_feature_order),
                 alt.Y("model_name:N", title=None, sort=audit_model_order),
-                alt.Column("cv_mode_label:N", title=None, sort=audit_mode_order),
                 tooltip=[
                     "cv_mode_label:N",
                     "feature_label:N",
@@ -964,6 +967,8 @@ def _(
                 audit_heatmap_base.mark_text(fontSize=10, color="#0f172a").encode(
                     text=alt.Text("mean_rmsle:Q", format=".3f")
                 ),
+            ).facet(
+                column=alt.Column("cv_mode_label:N", title=None, sort=audit_mode_order),
             ).properties(
                 title="Best logged RMSLE by validation mode",
             )
@@ -990,7 +995,7 @@ def _(
             )
             mode_order = overlap_df["cv_mode_label"].drop_duplicates().tolist()
             overlap_panel = (
-                alt.Chart(overlap_df)
+                alt.Chart(overlap_df.where(overlap_df.notna(), other=None))
                 .properties(width=220, height=max(120, 20 * len(overlap_order)))
                 .mark_bar()
                 .encode(

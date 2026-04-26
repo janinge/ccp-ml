@@ -6,8 +6,8 @@
 
 import marimo
 
-__generated_with = "0.23.2"
-app = marimo.App(width="full")
+__generated_with = "0.23.3"
+app = marimo.App(width="full", auto_download=["html"])
 
 
 @app.cell(hide_code=True)
@@ -230,7 +230,7 @@ def init():
             "X_apply": fit_result["X_apply"].reset_index(drop=True),
         }
 
-    alt.data_transformers.enable("vegafusion")
+    _ = alt.data_transformers.enable("vegafusion")
     return (
         DEFAULT_SEED,
         EXPORT_CONFIG_PATH,

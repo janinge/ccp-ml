@@ -6,8 +6,8 @@
 
 import marimo
 
-__generated_with = "0.23.2"
-app = marimo.App(width="full")
+__generated_with = "0.23.3"
+app = marimo.App(width="full", auto_download=["html"])
 
 
 @app.cell(hide_code=True)
@@ -160,7 +160,8 @@ def init():
         reducer = umap.UMAP(
             n_neighbors=25,
             min_dist=0.15,
-            random_state=seed,
+            # Parallel runs or deterministic runs with a warning?
+            # random_state=seed,
         )
         coordinates = reducer.fit_transform(scaled)
         clusterer = EVoCClusterFeaturizer(random_state=seed, output_dir=OUTPUT_DIR)
@@ -180,8 +181,14 @@ def init():
             }
         )
 
-    alt.data_transformers.enable("vegafusion")
-    return DEFAULT_SEED, load_embedding_geometry_bundle, mo
+    _ = alt.data_transformers.enable("vegafusion")
+    return (
+        DEFAULT_SEED,
+        alt,
+        load_embedding_geometry_bundle,
+        mo,
+        preview_embedding_map,
+    )
 
 
 @app.cell(hide_code=True)
@@ -212,7 +219,7 @@ def controls(DEFAULT_SEED, mo):
         label="UMAP color",
     )
     mo.hstack([embedding_source, seed, embedding_color], justify="start")
-    return (embedding_source,)
+    return embedding_color, embedding_source, seed
 
 
 @app.cell(hide_code=True)
@@ -236,17 +243,16 @@ def bundle_view(embedding_source, load_embedding_geometry_bundle, mo):
             mo.md(f"Could not load embeddings for `{embedding_source.value}`: `{exc}`"),
             kind="danger",
         )
-    return
+    return (bundle,)
 
 
-app._unparsable_cell(
-    r"""
+@app.cell(hide_code=True)
+def chart(alt, bundle, embedding_color, mo, preview_embedding_map, seed):
     if bundle is None:
-        mo.callout(
-            mo.md("No embedding bundle available to visualize."),
-            kind="info",
+        mo.stop(
+            True,
+            mo.callout(mo.md("No embedding bundle available to visualize."), kind="info"),
         )
-        return
 
     embedding_map = preview_embedding_map(bundle, seed=int(seed.value))
     color_field = embedding_color.value
@@ -255,7 +261,6 @@ app._unparsable_cell(
     else:
         color = alt.Color(f"{color_field}:Q", title=color_field.replace("_", " "))
 
-    source_label = "CLAY" if bundle.embedding_source == "clay" else "SatMAE"
     chart = (
         alt.Chart(embedding_map)
         .mark_circle(size=65, opacity=0.85)
@@ -274,7 +279,7 @@ app._unparsable_cell(
         .properties(
             width=760,
             height=420,
-            title=f"{source_label} embedding map colored by {color_field.replace('_', ' ')}",
+            title=f"{'CLAY' if bundle.embedding_source == 'clay' else 'SatMAE'} embedding map colored by {color_field.replace('_', ' ')}",
         )
     )
 
@@ -286,9 +291,7 @@ app._unparsable_cell(
             chart,
         ]
     )
-    """,
-    column=None, disabled=False, hide_code=True, name="chart"
-)
+    return
 
 
 if __name__ == "__main__":

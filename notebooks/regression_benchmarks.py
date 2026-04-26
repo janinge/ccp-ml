@@ -6,8 +6,8 @@
 
 import marimo
 
-__generated_with = "0.23.2"
-app = marimo.App(width="full")
+__generated_with = "0.23.3"
+app = marimo.App(width="full", auto_download=["html"])
 
 
 @app.cell(hide_code=True)
@@ -496,7 +496,7 @@ def init():
             calibration_metrics,
         )
 
-    alt.data_transformers.enable("vegafusion")
+    _ = alt.data_transformers.enable("vegafusion")
     return (
         DEFAULT_SEED,
         EMBEDDING_SOURCE_LABELS,
