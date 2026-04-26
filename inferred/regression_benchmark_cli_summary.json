@@ -1,0 +1,1724 @@
+[
+  {
+    "cv_mode": "research_country_year",
+    "view_name": "tabular_core",
+    "best_model_name": "random_forest",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.1802581709080959,
+        "std_rmsle": 0.07590622046353675,
+        "fit_seconds": 19.723872187081724,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.186169837311586,
+        "std_rmsle": 0.09529230888533897,
+        "fit_seconds": 430.0162787619047,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.1888683846572622,
+        "std_rmsle": 0.0940560711673313,
+        "fit_seconds": 29.455212867818773,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.19270974007471212,
+        "std_rmsle": 0.08386403982463814,
+        "fit_seconds": 0.3791962298564613,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.2097893664157308,
+        "std_rmsle": 0.0868275293075978,
+        "fit_seconds": 1337.2672443939373,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1990256933131742,
+        "std_rmsle": 0.18822248000729186,
+        "fit_seconds": 0.48409203672781587,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "research_country_year",
+    "view_name": "tabular_sat",
+    "best_model_name": "random_forest",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.1849576896515345,
+        "std_rmsle": 0.0801440595274407,
+        "fit_seconds": 20.933598418254405,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.1863467678460073,
+        "std_rmsle": 0.09370838688725429,
+        "fit_seconds": 14.138401519972831,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.188663103417942,
+        "std_rmsle": 0.08475607796436813,
+        "fit_seconds": 38.68998611625284,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "hist_gbrt",
+        "family": "hist_gbrt",
+        "mean_rmsle": 0.1908091773552974,
+        "std_rmsle": 0.08240384783032143,
+        "fit_seconds": 4.7419098587706685,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.19278344422719337,
+        "std_rmsle": 0.08723694770429287,
+        "fit_seconds": 0.40538823092356324,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.39260281693915716,
+        "std_rmsle": 0.10743447748704858,
+        "fit_seconds": 1677.4960913383402,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1990256933131742,
+        "std_rmsle": 0.18822248000729186,
+        "fit_seconds": 0.3904642937704921,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "research_country_year",
+    "view_name": "tabular_core_plus_viirs_s2_products",
+    "best_model_name": "random_forest",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.1829112462115197,
+        "std_rmsle": 0.07767866377317492,
+        "fit_seconds": 20.050675253849477,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.18702863195249578,
+        "std_rmsle": 0.09837514978790701,
+        "fit_seconds": 11.180644978769124,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.18870847264545176,
+        "std_rmsle": 0.08996551618059762,
+        "fit_seconds": 38.64837559685111,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "hist_gbrt",
+        "family": "hist_gbrt",
+        "mean_rmsle": 0.18999087454253025,
+        "std_rmsle": 0.08243126084943335,
+        "fit_seconds": 4.752628664020449,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.1926565190692859,
+        "std_rmsle": 0.08553271813999287,
+        "fit_seconds": 0.38527874182909727,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.3616226477121837,
+        "std_rmsle": 0.0940628689029523,
+        "fit_seconds": 1483.9977347683161,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1990256933131742,
+        "std_rmsle": 0.18822248000729186,
+        "fit_seconds": 0.34912390634417534,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "research_country_year",
+    "view_name": "tabular_core_plus_implisat",
+    "best_model_name": "random_forest",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.17972591964842427,
+        "std_rmsle": 0.0774905915163234,
+        "fit_seconds": 20.55623210920021,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.18098573548988814,
+        "std_rmsle": 0.09323459873784104,
+        "fit_seconds": 9.904878618195653,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.1826023753961578,
+        "std_rmsle": 0.08927384819126327,
+        "fit_seconds": 32.04121678415686,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "hist_gbrt",
+        "family": "hist_gbrt",
+        "mean_rmsle": 0.1832421048824927,
+        "std_rmsle": 0.08425310565696913,
+        "fit_seconds": 4.639991795178503,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.1940221891550956,
+        "std_rmsle": 0.08495256877010898,
+        "fit_seconds": 0.3502869373187423,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.3091054844784575,
+        "std_rmsle": 0.14360642824486228,
+        "fit_seconds": 1408.5151547049172,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1990256933131742,
+        "std_rmsle": 0.18822248000729186,
+        "fit_seconds": 0.3416972327977419,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "research_country_year",
+    "view_name": "clay_pca",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.1921514624811778,
+        "std_rmsle": 0.08356501205673426,
+        "fit_seconds": 63.82069700025022,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "svr_pca64",
+        "family": "svr",
+        "mean_rmsle": 0.28376196611668947,
+        "std_rmsle": 0.07795612867528136,
+        "fit_seconds": 3.6433784691616893,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "ridge_pca128",
+        "family": "ridge",
+        "mean_rmsle": 0.2986377844860725,
+        "std_rmsle": 0.06410387721053915,
+        "fit_seconds": 3.309101958759129,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 128.0
+      },
+      {
+        "model_name": "ridge_pca64",
+        "family": "ridge",
+        "mean_rmsle": 0.3313050786207666,
+        "std_rmsle": 0.061683398352989964,
+        "fit_seconds": 2.2440920141525567,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.4346532548354804,
+        "std_rmsle": 0.06935932565680555,
+        "fit_seconds": 682.0447459970601,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1990256933131742,
+        "std_rmsle": 0.18822248000729186,
+        "fit_seconds": 2.5303815212100744,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      }
+    ]
+  },
+  {
+    "cv_mode": "research_country_year",
+    "view_name": "satmae_pca",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.2575564488955526,
+        "std_rmsle": 0.10640493006309357,
+        "fit_seconds": 60.617188127711415,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "svr_pca64",
+        "family": "svr",
+        "mean_rmsle": 0.40222109288090335,
+        "std_rmsle": 0.10175357685402706,
+        "fit_seconds": 3.334317021071911,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "ridge_pca128",
+        "family": "ridge",
+        "mean_rmsle": 0.4680629700393685,
+        "std_rmsle": 0.047968787782805396,
+        "fit_seconds": 4.215826994739473,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 128.0
+      },
+      {
+        "model_name": "ridge_pca64",
+        "family": "ridge",
+        "mean_rmsle": 0.6119120662082328,
+        "std_rmsle": 0.06505711471508835,
+        "fit_seconds": 2.4175570998340845,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.6249490507656292,
+        "std_rmsle": 0.05696624047104837,
+        "fit_seconds": 684.7765168389305,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1990256933131742,
+        "std_rmsle": 0.18822248000729186,
+        "fit_seconds": 2.7745352196507156,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      }
+    ]
+  },
+  {
+    "cv_mode": "research_country_year",
+    "view_name": "tabular_core_plus_clay_cluster",
+    "best_model_name": "random_forest_cluster",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "random_forest_cluster",
+        "family": "random_forest",
+        "mean_rmsle": 0.18109029238005242,
+        "std_rmsle": 0.07547993094535341,
+        "fit_seconds": 204.316109506879,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.18473216838107007,
+        "std_rmsle": 0.09356143040753749,
+        "fit_seconds": 327.55679563898593,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge_cluster",
+        "family": "ridge",
+        "mean_rmsle": 0.19463870867279043,
+        "std_rmsle": 0.08331437439772929,
+        "fit_seconds": 186.74644997203723,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost_cluster",
+        "family": "catboost",
+        "mean_rmsle": 0.19678467955213408,
+        "std_rmsle": 0.09669680557976168,
+        "fit_seconds": 212.51189186004922,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.25938520807200627,
+        "std_rmsle": 0.14728636457847266,
+        "fit_seconds": 1585.089993381407,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1990256933131742,
+        "std_rmsle": 0.18822248000729186,
+        "fit_seconds": 313.4592518382706,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "research_country_year",
+    "view_name": "tabular_core_plus_satmae_cluster",
+    "best_model_name": "random_forest_cluster",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "random_forest_cluster",
+        "family": "random_forest",
+        "mean_rmsle": 0.18020074204675043,
+        "std_rmsle": 0.07521765980149878,
+        "fit_seconds": 203.66320573491976,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.18368753282530334,
+        "std_rmsle": 0.09298822760860803,
+        "fit_seconds": 329.83383399713784,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge_cluster",
+        "family": "ridge",
+        "mean_rmsle": 0.19302365003966374,
+        "std_rmsle": 0.08406401321900155,
+        "fit_seconds": 126.13954981882125,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost_cluster",
+        "family": "catboost",
+        "mean_rmsle": 0.19777209514356142,
+        "std_rmsle": 0.10040405259893942,
+        "fit_seconds": 193.5540977162309,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.2961552133807142,
+        "std_rmsle": 0.10882601295760033,
+        "fit_seconds": 1614.6146592786536,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1990256933131742,
+        "std_rmsle": 0.18822248000729186,
+        "fit_seconds": 184.71741514466703,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "group_location",
+    "view_name": "tabular_core",
+    "best_model_name": "catboost",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.22590170151022995,
+        "std_rmsle": 0.03165771078938123,
+        "fit_seconds": 7.4959037699736655,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.22760240044191143,
+        "std_rmsle": 0.028260426525199382,
+        "fit_seconds": 11.592946883291006,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.24093642162908643,
+        "std_rmsle": 0.03369132364404881,
+        "fit_seconds": 79.74603162007406,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.25414706756018485,
+        "std_rmsle": 0.052543534607536684,
+        "fit_seconds": 0.21451328601688147,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.3204994643882829,
+        "std_rmsle": 0.0887665829998904,
+        "fit_seconds": 644.329407076817,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.106481724091492,
+        "std_rmsle": 0.03363230958331729,
+        "fit_seconds": 0.22766457218676805,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "group_location",
+    "view_name": "tabular_sat",
+    "best_model_name": "random_forest",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.23073635946190887,
+        "std_rmsle": 0.023465382322788286,
+        "fit_seconds": 11.347994163166732,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "hist_gbrt",
+        "family": "hist_gbrt",
+        "mean_rmsle": 0.23436289077610456,
+        "std_rmsle": 0.022439385764677522,
+        "fit_seconds": 2.8444875120185316,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.23554466544505517,
+        "std_rmsle": 0.03533418302289074,
+        "fit_seconds": 10.764868981670588,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.2476872787607281,
+        "std_rmsle": 0.03128968136079642,
+        "fit_seconds": 84.45032208273187,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.263015382455911,
+        "std_rmsle": 0.051378551610128276,
+        "fit_seconds": 0.23387627489864826,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.4600882231890483,
+        "std_rmsle": 0.12097131296438295,
+        "fit_seconds": 810.0961762107909,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.106481724091492,
+        "std_rmsle": 0.03363230958331729,
+        "fit_seconds": 0.21582477679476142,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "group_location",
+    "view_name": "tabular_core_plus_viirs_s2_products",
+    "best_model_name": "random_forest",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.2288249036304682,
+        "std_rmsle": 0.023777603175932947,
+        "fit_seconds": 11.033268383238465,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.2303227233689537,
+        "std_rmsle": 0.03125120151745085,
+        "fit_seconds": 8.7080560317263,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "hist_gbrt",
+        "family": "hist_gbrt",
+        "mean_rmsle": 0.23295295613530947,
+        "std_rmsle": 0.023981023332310315,
+        "fit_seconds": 2.5744552612304688,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.24488235590737037,
+        "std_rmsle": 0.031188747318199147,
+        "fit_seconds": 81.56218379130587,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.2624931397126344,
+        "std_rmsle": 0.05205149936784159,
+        "fit_seconds": 0.21227688482031226,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.3696807307699136,
+        "std_rmsle": 0.09139764693140025,
+        "fit_seconds": 710.2162533020601,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.106481724091492,
+        "std_rmsle": 0.03363230958331729,
+        "fit_seconds": 0.2013753498904407,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "group_location",
+    "view_name": "tabular_core_plus_implisat",
+    "best_model_name": "random_forest",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.22437595376405603,
+        "std_rmsle": 0.02716931662278341,
+        "fit_seconds": 11.208379049785435,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.22862753190360566,
+        "std_rmsle": 0.030330923515932636,
+        "fit_seconds": 7.519311962183565,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "hist_gbrt",
+        "family": "hist_gbrt",
+        "mean_rmsle": 0.2308725643136186,
+        "std_rmsle": 0.024490757251761863,
+        "fit_seconds": 2.645396762061864,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.24180082852298418,
+        "std_rmsle": 0.03798953033210725,
+        "fit_seconds": 80.12079083593562,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.26531138887877875,
+        "std_rmsle": 0.05720888375757064,
+        "fit_seconds": 0.20835322281345725,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.3374366947455984,
+        "std_rmsle": 0.08796164554698709,
+        "fit_seconds": 646.182059766259,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.106481724091492,
+        "std_rmsle": 0.03363230958331729,
+        "fit_seconds": 0.21629464719444513,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "group_location",
+    "view_name": "clay_pca",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.2975304694136466,
+        "std_rmsle": 0.11974096361286171,
+        "fit_seconds": 108.29539086204022,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "ridge_pca128",
+        "family": "ridge",
+        "mean_rmsle": 0.4061903242689614,
+        "std_rmsle": 0.08169280080139346,
+        "fit_seconds": 2.3096909620799124,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 128.0
+      },
+      {
+        "model_name": "ridge_pca64",
+        "family": "ridge",
+        "mean_rmsle": 0.4080586105734053,
+        "std_rmsle": 0.07715838903072691,
+        "fit_seconds": 1.2364418329671025,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "svr_pca64",
+        "family": "svr",
+        "mean_rmsle": 0.45749662336717956,
+        "std_rmsle": 0.08690685581302439,
+        "fit_seconds": 1.9088639132678509,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.5340500551944017,
+        "std_rmsle": 0.0775626663263371,
+        "fit_seconds": 342.1657878300175,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.106481724091492,
+        "std_rmsle": 0.03363230958331729,
+        "fit_seconds": 1.2022712677717209,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      }
+    ]
+  },
+  {
+    "cv_mode": "group_location",
+    "view_name": "satmae_pca",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.5667380987816123,
+        "std_rmsle": 0.13425786015358457,
+        "fit_seconds": 107.278654826805,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "ridge_pca128",
+        "family": "ridge",
+        "mean_rmsle": 0.650657938719091,
+        "std_rmsle": 0.07783003041844948,
+        "fit_seconds": 2.4849930312484503,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 128.0
+      },
+      {
+        "model_name": "svr_pca64",
+        "family": "svr",
+        "mean_rmsle": 0.6761567009295317,
+        "std_rmsle": 0.1337642684297014,
+        "fit_seconds": 1.6620620032772422,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "ridge_pca64",
+        "family": "ridge",
+        "mean_rmsle": 0.749234812467886,
+        "std_rmsle": 0.09952892049634533,
+        "fit_seconds": 1.4549125996418297,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.8540089501850406,
+        "std_rmsle": 0.13094199269517784,
+        "fit_seconds": 341.8609606428072,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.106481724091492,
+        "std_rmsle": 0.03363230958331729,
+        "fit_seconds": 1.3424484399147332,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      }
+    ]
+  },
+  {
+    "cv_mode": "group_location",
+    "view_name": "tabular_core_plus_clay_cluster",
+    "best_model_name": "catboost_cluster",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "catboost_cluster",
+        "family": "catboost",
+        "mean_rmsle": 0.22607998240631785,
+        "std_rmsle": 0.03240071647418848,
+        "fit_seconds": 116.33006104407832,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "random_forest_cluster",
+        "family": "random_forest",
+        "mean_rmsle": 0.22762143657398243,
+        "std_rmsle": 0.02941959779997838,
+        "fit_seconds": 114.28252655826509,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.24079902155003183,
+        "std_rmsle": 0.035190404315148846,
+        "fit_seconds": 184.06447156285867,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge_cluster",
+        "family": "ridge",
+        "mean_rmsle": 0.25590148510850713,
+        "std_rmsle": 0.052767330756938124,
+        "fit_seconds": 103.15110361296684,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.3742948446700455,
+        "std_rmsle": 0.0926823555449418,
+        "fit_seconds": 736.8747288086452,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.106481724091492,
+        "std_rmsle": 0.03363230958331729,
+        "fit_seconds": 104.59288723720238,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "group_location",
+    "view_name": "tabular_core_plus_satmae_cluster",
+    "best_model_name": "catboost_cluster",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "catboost_cluster",
+        "family": "catboost",
+        "mean_rmsle": 0.22658738215964624,
+        "std_rmsle": 0.030194837525596478,
+        "fit_seconds": 112.03147468203679,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "random_forest_cluster",
+        "family": "random_forest",
+        "mean_rmsle": 0.22717210412788283,
+        "std_rmsle": 0.028366190988002218,
+        "fit_seconds": 117.17167299985886,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.24036517433685342,
+        "std_rmsle": 0.035011380614412134,
+        "fit_seconds": 180.2967989789322,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge_cluster",
+        "family": "ridge",
+        "mean_rmsle": 0.254121813748817,
+        "std_rmsle": 0.055678758729850494,
+        "fit_seconds": 102.14066930115223,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.3751781029700347,
+        "std_rmsle": 0.17859038345215147,
+        "fit_seconds": 741.764645865187,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.106481724091492,
+        "std_rmsle": 0.03363230958331729,
+        "fit_seconds": 102.41145547199994,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "kfold",
+    "view_name": "tabular_core",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.19984920040832893,
+        "std_rmsle": 0.022930118615347224,
+        "fit_seconds": 78.03849098598585,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.2021646894839333,
+        "std_rmsle": 0.024846885684027948,
+        "fit_seconds": 18.222466436214745,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.20337929715748043,
+        "std_rmsle": 0.02159441390131979,
+        "fit_seconds": 11.79827880486846,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.20748300796177813,
+        "std_rmsle": 0.023658945224237612,
+        "fit_seconds": 0.19151096604764462,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.2862681571350364,
+        "std_rmsle": 0.07436976081864258,
+        "fit_seconds": 667.6883793896995,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1076840296667303,
+        "std_rmsle": 0.01170134169708326,
+        "fit_seconds": 0.20226950105279684,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "kfold",
+    "view_name": "tabular_sat",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.20316035493561194,
+        "std_rmsle": 0.02333202476211998,
+        "fit_seconds": 85.72076218109578,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.21012847308305513,
+        "std_rmsle": 0.022694684357630442,
+        "fit_seconds": 0.22774024214595556,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.21034029133399565,
+        "std_rmsle": 0.023624339894176633,
+        "fit_seconds": 12.321284047793597,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.21054830244979858,
+        "std_rmsle": 0.027025852788376797,
+        "fit_seconds": 19.459272919222713,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "hist_gbrt",
+        "family": "hist_gbrt",
+        "mean_rmsle": 0.21402328113514496,
+        "std_rmsle": 0.02279580112025086,
+        "fit_seconds": 2.9663096657022834,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.4412728710852183,
+        "std_rmsle": 0.24408644255787632,
+        "fit_seconds": 841.038176192902,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1076840296667303,
+        "std_rmsle": 0.01170134169708326,
+        "fit_seconds": 0.21246567508205771,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "kfold",
+    "view_name": "tabular_core_plus_viirs_s2_products",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.20151396751065903,
+        "std_rmsle": 0.022076286453098927,
+        "fit_seconds": 76.28265291079879,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.20682952550237946,
+        "std_rmsle": 0.024249549331789834,
+        "fit_seconds": 18.26437931507826,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.20732236470920418,
+        "std_rmsle": 0.021853972246490164,
+        "fit_seconds": 11.85852602077648,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.20942544870223173,
+        "std_rmsle": 0.022799567075413592,
+        "fit_seconds": 0.20146720996126533,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "hist_gbrt",
+        "family": "hist_gbrt",
+        "mean_rmsle": 0.21206695177157026,
+        "std_rmsle": 0.022979161387819594,
+        "fit_seconds": 2.8435425208881497,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.29707200069144213,
+        "std_rmsle": 0.05422266138518637,
+        "fit_seconds": 751.235278239008,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1076840296667303,
+        "std_rmsle": 0.01170134169708326,
+        "fit_seconds": 0.19688750803470612,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "kfold",
+    "view_name": "tabular_core_plus_implisat",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.1945904729931181,
+        "std_rmsle": 0.022220939835721893,
+        "fit_seconds": 82.98265565605834,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "random_forest",
+        "family": "random_forest",
+        "mean_rmsle": 0.19795574502863936,
+        "std_rmsle": 0.02329270902080251,
+        "fit_seconds": 12.007697647903115,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost",
+        "family": "catboost",
+        "mean_rmsle": 0.19810755125456497,
+        "std_rmsle": 0.025359644317185404,
+        "fit_seconds": 17.070798641070724,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "hist_gbrt",
+        "family": "hist_gbrt",
+        "mean_rmsle": 0.2016703187356927,
+        "std_rmsle": 0.026025175640735143,
+        "fit_seconds": 2.9085211297497153,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge",
+        "family": "ridge",
+        "mean_rmsle": 0.20831893803289483,
+        "std_rmsle": 0.0240032090475419,
+        "fit_seconds": 0.24059129692614079,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.2998866261680537,
+        "std_rmsle": 0.04594014121852193,
+        "fit_seconds": 741.3230303069577,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1076840296667303,
+        "std_rmsle": 0.01170134169708326,
+        "fit_seconds": 0.2269480712711811,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "kfold",
+    "view_name": "clay_pca",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.22919475239233988,
+        "std_rmsle": 0.02433155283692627,
+        "fit_seconds": 112.88793215481564,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "ridge_pca128",
+        "family": "ridge",
+        "mean_rmsle": 0.3143294667112614,
+        "std_rmsle": 0.020819324542980525,
+        "fit_seconds": 2.3032329101115465,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 128.0
+      },
+      {
+        "model_name": "svr_pca64",
+        "family": "svr",
+        "mean_rmsle": 0.32416712639686673,
+        "std_rmsle": 0.021134597556020613,
+        "fit_seconds": 2.042176583316177,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "ridge_pca64",
+        "family": "ridge",
+        "mean_rmsle": 0.3367974746344024,
+        "std_rmsle": 0.029769646298564382,
+        "fit_seconds": 1.2741210190579295,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.48326037470031763,
+        "std_rmsle": 0.058270612683063855,
+        "fit_seconds": 334.22426423989236,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1076840296667303,
+        "std_rmsle": 0.01170134169708326,
+        "fit_seconds": 1.2914728578180075,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      }
+    ]
+  },
+  {
+    "cv_mode": "kfold",
+    "view_name": "satmae_pca",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.28951094866571603,
+        "std_rmsle": 0.04887956578747041,
+        "fit_seconds": 112.1969356960617,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "svr_pca64",
+        "family": "svr",
+        "mean_rmsle": 0.41581193625795543,
+        "std_rmsle": 0.037117412416588454,
+        "fit_seconds": 2.047594105359167,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "ridge_pca128",
+        "family": "ridge",
+        "mean_rmsle": 0.46540701054085176,
+        "std_rmsle": 0.03509121816519528,
+        "fit_seconds": 2.413092517759651,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 128.0
+      },
+      {
+        "model_name": "ridge_pca64",
+        "family": "ridge",
+        "mean_rmsle": 0.5928475729465877,
+        "std_rmsle": 0.03819634964346388,
+        "fit_seconds": 1.4684697361662984,
+        "status": "ok",
+        "notes": "",
+        "pca_components": 64.0
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.6685722529304721,
+        "std_rmsle": 0.07049138905424772,
+        "fit_seconds": 332.8242150628939,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1076840296667303,
+        "std_rmsle": 0.01170134169708326,
+        "fit_seconds": 1.7091599837876856,
+        "status": "ok",
+        "notes": "",
+        "pca_components": NaN
+      }
+    ]
+  },
+  {
+    "cv_mode": "kfold",
+    "view_name": "tabular_core_plus_clay_cluster",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.20034218438407767,
+        "std_rmsle": 0.022750106082894135,
+        "fit_seconds": 189.6488823890686,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost_cluster",
+        "family": "catboost",
+        "mean_rmsle": 0.20301654833162813,
+        "std_rmsle": 0.024177386156265097,
+        "fit_seconds": 133.94247994711623,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "random_forest_cluster",
+        "family": "random_forest",
+        "mean_rmsle": 0.20427368682543134,
+        "std_rmsle": 0.022192846144083903,
+        "fit_seconds": 115.73808149807155,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge_cluster",
+        "family": "ridge",
+        "mean_rmsle": 0.2084297389468083,
+        "std_rmsle": 0.02320803901711229,
+        "fit_seconds": 106.46958618517965,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.30959253944698384,
+        "std_rmsle": 0.08259299219540836,
+        "fit_seconds": 880.0711050219834,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1076840296667303,
+        "std_rmsle": 0.01170134169708326,
+        "fit_seconds": 104.86057997588068,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  },
+  {
+    "cv_mode": "kfold",
+    "view_name": "tabular_core_plus_satmae_cluster",
+    "best_model_name": "tabpfn_full",
+    "tuning_summary": {},
+    "results": [
+      {
+        "model_name": "tabpfn_full",
+        "family": "tabpfn",
+        "mean_rmsle": 0.20065979325378552,
+        "std_rmsle": 0.02183694968391102,
+        "fit_seconds": 187.44673442607746,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "catboost_cluster",
+        "family": "catboost",
+        "mean_rmsle": 0.2027751518361042,
+        "std_rmsle": 0.023291715002975243,
+        "fit_seconds": 130.514686295297,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "random_forest_cluster",
+        "family": "random_forest",
+        "mean_rmsle": 0.20441754641635748,
+        "std_rmsle": 0.02079831865472348,
+        "fit_seconds": 113.40642157616094,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "ridge_cluster",
+        "family": "ridge",
+        "mean_rmsle": 0.2089804305447706,
+        "std_rmsle": 0.024007465944119257,
+        "fit_seconds": 105.27466942183673,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "nam_full",
+        "family": "nam",
+        "mean_rmsle": 0.2796562590794129,
+        "std_rmsle": 0.050080053767051935,
+        "fit_seconds": 866.9820197313093,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      },
+      {
+        "model_name": "dummy_mean",
+        "family": "dummy",
+        "mean_rmsle": 1.1076840296667303,
+        "std_rmsle": 0.01170134169708326,
+        "fit_seconds": 106.04572645574808,
+        "status": "ok",
+        "notes": "",
+        "pca_components": null
+      }
+    ]
+  }
+]
